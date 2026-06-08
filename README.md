@@ -159,7 +159,7 @@ all pass against a temp copy — your real config is never used in tests.
 | `edits.py` | the single safe writer (backup → atomic write) for every change |
 | `open-dashboard.sh` | detached launcher used by `/mcptax` |
 | `install.sh` | one-shot installer for the slash command |
-| `test_dashboard.py`, `test_edits.py` | safety + behavior tests |
+| `test_dashboard.py`, `test_edits.py`, `test_actions.py` | safety + behavior tests (incl. every button's API path) |
 
 Install of the slash command: `~/.claude/commands/mcptax.md` (remove that file to
 uninstall).

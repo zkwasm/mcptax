@@ -61,7 +61,7 @@ def test_http_endpoints():
     base = f"http://127.0.0.1:{port}"
     try:
         html = urllib.request.urlopen(base + "/").read().decode()
-        assert "MCP Token Budget" in html, "dashboard HTML must render"
+        assert "Context Token Budget" in html, "dashboard HTML must render"
         print("✓ GET / serves the dashboard HTML")
 
         data = json.loads(urllib.request.urlopen(base + "/api/data").read())
