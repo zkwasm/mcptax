@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+# mcptax backup/temp files (created next to edited configs, never in-repo, but be safe)
+*.mcptax-bak-*
+*.mcptax-tmp-*
+# internal handover notes — intentionally kept out of the public repo
+HANDOVER.md
+*.orig.png
